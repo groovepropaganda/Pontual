@@ -171,7 +171,7 @@
 
   window.audit = function (text) {
     db.audit.unshift({ id: crypto.randomUUID(), at: new Date().toISOString(), text });
-    window.save();
+    return window.save();
   };
 
   window.backupData = function () {
